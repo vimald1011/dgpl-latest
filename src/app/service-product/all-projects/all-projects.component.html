@@ -1,0 +1,48 @@
+<app-nav-all></app-nav-all>
+
+<div class="project-container-own">
+    <section class="header-section" data-aos="fade-up" data-aos-delay="300">
+        <h1>
+            projects
+        </h1>
+    </section>
+    <section class="main-showcase-section text-uppercase" data-aos="fade-up" data-aos-delay="300">
+        @for (project of projects; track $index) {
+        <div class="project-individual" data-aos="fade-up" data-aos-delay="400">
+            <div class="image-showcase-div">
+                <img [src]="project.project_image" alt="">
+            </div>
+            <div class="naming-section">
+                <h3>{{project.project_name}}</h3>
+                <p><i class="bi bi-pin-map"></i> {{project.project_location}}</p>
+                <a class="btn" (click)="openModal(project)" data-bs-toggle="modal" data-bs-target="#projectModal">read
+                    more</a>
+
+            </div>
+        </div>
+        }
+    </section>
+
+</div>
+<!-- Modal -->
+<div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">{{ selectedProject?.project_name }}</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Client:</strong> {{ selectedProject?.client }}</p>
+                <p><strong>Work Type:</strong> {{ selectedProject?.work_type }}</p>
+                <p><strong>Area:</strong> {{ selectedProject?.area }}</p>
+                <p><strong>Duration:</strong> {{ selectedProject?.duration }}</p>
+                <p><strong>Location:</strong> {{ selectedProject?.project_location }}</p>
+                <p><strong>Status:</strong> {{ selectedProject?.status }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<app-contact></app-contact>
+<app-footer-section></app-footer-section>

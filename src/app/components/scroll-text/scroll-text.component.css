@@ -1,0 +1,58 @@
+.scrolling-words-container {
+  display: flex;
+  align-items: center;
+  /* font-size: 4rem; */
+  font-size: calc(4vw);
+  font-weight: 600;
+  width: 99vw;
+  max-width: 1700px;
+  height: 15rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+  /* background-color: #34a853; */
+}
+
+.scrolling-words-box {
+  height: 5.4rem;
+  overflow: hidden;
+}
+
+.scrolling-words-box ul {
+  margin: 0 0.725rem 0 0;
+  padding: 0;
+}
+
+.scrolling-words-box ul li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 5.4rem;
+  list-style: none;
+}
+
+.scrolling-words-box ul li:nth-child(1),
+.scrolling-words-box ul li:nth-child(5) {
+  color: var(--primary-color);
+}
+
+.scrolling-words-box ul li:nth-child(2) {
+  color: var(--secondary-color);
+}
+
+.scrolling-words-box ul li:nth-child(3) {
+  color: var(--accent-color);
+}
+
+.scrolling-words-box ul li:nth-child(4) {
+  color: #34a853;
+}
+
+@media (min-width: 400px) and (max-width: 1001px) {
+  .scrolling-words-container {
+    font-size: calc(4.5vw);
+    height: 9rem;
+    /* background-color: red; */
+  }
+}

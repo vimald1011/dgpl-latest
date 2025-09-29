@@ -1,0 +1,238 @@
+.section-heading-career {
+  width: 100vw;
+  max-width: 1700px;
+  height: 20rem;
+  background-color: #425e8f;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.section-heading-career h1 {
+  color: #fee7ca;
+  font-size: 4rem;
+  font-family: var(--nav-text);
+  font-weight: 600;
+  text-transform: capitalize;
+  margin-left: 4rem;
+}
+
+.beliefcon {
+  width: 99vw;
+  margin: auto;
+  padding: 1rem 4rem;
+}
+
+.hcard {
+  color: white;
+  margin-top: 30px;
+  font-size: 1.5em;
+  margin-bottom: 5px;
+  font-weight: normal;
+}
+
+.bdiv {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 2rem;
+  justify-content: space-evenly;
+  height: fit-content;
+  font-size: 14px;
+  text-align: center;
+  color: white;
+  width: 100%;
+  margin-top: 2rem;
+}
+.bcards p {
+  font-family: var(--paragraph-text);
+  padding: 0 1em;
+  text-align: left;
+  font-size: 1.1em;
+}
+
+h3.hcard {
+  font-family: var(--);
+  text-align: left;
+  font-weight: normal;
+  margin-top: 0.5em;
+  color: white;
+  padding: 1em;
+}
+
+.bcards {
+  height: 250px;
+  width: 240px;
+  color: white;
+  overflow: hidden;
+  display: inline-block;
+  background-color: #498cbc;
+  background-color: #0c6791;
+  border: 3px solid white;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px 0px var(--primary-color);
+}
+
+.career-content {
+  width: 99vw;
+  margin: auto;
+  padding: 1rem 4rem;
+  color: #424242;
+  text-align: left;
+  margin-bottom: 5rem;
+}
+
+.sh {
+  font-weight: 600;
+  color: var(--accent-color);
+  font-family: var(--nav-text);
+  margin: 2em 0 0.5em 2em;
+}
+
+.paragraph-section-career {
+  width: 100%;
+  text-align: left;
+}
+
+.career-content p {
+  padding: 0 10%;
+  font-family: var(--paragraph-text);
+  /* padding: 0 0.5em; */
+}
+
+.opportunity-section {
+  padding: 3rem 4rem;
+  background-color: #0c6791;
+}
+
+.current-opening-heading {
+  margin: 1em 0 1em 2em;
+  font-family: var(--nav-text);
+  color: var(--subheading-color);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.card-title {
+  color: var(--accent-color);
+}
+
+.button-29 {
+  align-items: center;
+  appearance: none;
+  background-image: radial-gradient(
+    100% 100% at 100% 0,
+    var(--secondary-color) 100%
+  );
+  border: 0;
+  border-radius: 6px;
+  box-shadow: rgba(229, 220, 47, 0.4) 0 2px 4px,
+    rgba(191, 225, 0, 0.3) 0 7px 13px -3px,
+    rgba(138, 135, 2, 0.5) 0 -3px 0 inset;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: var(--nav-text);
+  height: 3rem;
+  width: 30%;
+  min-width: 10rem;
+  min-height: 48px;
+  justify-content: center;
+  line-height: 1;
+  list-style: none;
+  overflow: hidden;
+  padding-left: 16px;
+  padding-right: 16px;
+  position: relative;
+  text-align: left;
+  text-decoration: none;
+  transition: box-shadow 0.15s, transform 0.15s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  will-change: box-shadow, transform;
+  font-size: 20px;
+  /* font-weight: 600; */
+  margin-top: 1rem;
+}
+
+.button-29:hover {
+  background-image: none;
+  background-color: var(--accent-color);
+  box-shadow: rgba(62, 66, 35, 0.4) 0 4px 8px,
+    rgba(45, 35, 66, 0.3) 0 7px 13px -3px, var(--secondary-color) 0 -3px 0 inset;
+  transform: translateY(-2px);
+}
+
+.button-29:active {
+  box-shadow: #afc317 0 3px 7px inset;
+  transform: translateY(2px);
+}
+
+.modal {
+  margin-top: 100px;
+}
+
+@media (max-width: 550px) {
+  .career-content {
+    padding: 1rem;
+  }
+
+  .current-opening-heading {
+    margin: 0;
+    text-align: center;
+  }
+
+  .show-jobs-own {
+    padding-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-section-career {
+    width: 80%;
+  }
+
+  .card-body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+
+  .button-29 {
+    background-color: var(--secondary-color);
+  }
+}
+
+@media (min-width: 551px) and (max-width: 1000px) {
+  .show-jobs-own {
+    padding-top: 2rem;
+  }
+
+  .card {
+    height: 100%;
+    min-height: 20rem;
+  }
+
+  .card-body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+  }
+
+  .button-29 {
+    background-color: var(--secondary-color);
+  }
+}
+
+@media (min-width: 1001px) {
+  .section-heading-career {
+    width: 99vw;
+  }
+}

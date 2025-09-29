@@ -1,0 +1,27 @@
+<div class="carousel-wrapper" (mouseenter)="pauseAutoSlide()" (mouseleave)="startAutoSlide()"
+    (touchstart)="onTouchStart($event)" (touchend)="onTouchEnd($event)">
+    <div class="image-slice" *ngFor="let slice of [0,1,2,3]; let i = index" [ngClass]="'slice-' + i"
+        [ngStyle]="{'background-image': 'url(' + currentImage + ')'}">
+    </div>
+
+    <!-- Text Overlay -->
+    <div class="carousel-caption" *ngIf="carouselItems[currentIndex]">
+        <h3>{{ carouselItems[currentIndex].heading }}</h3>
+        <p>{{ carouselItems[currentIndex].paragraph }}</p>
+    </div>
+
+    <!-- Arrows -->
+    <button class="carousel-control prev" (click)="prevSlide()">
+        ‹
+    </button>
+    <button class="carousel-control next" (click)="nextSlide()">
+        ›
+    </button>
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+        <button *ngFor="let item of carouselItems; let i = index" [class.active]="i === currentIndex"
+            (click)="goToSlide(i)">
+        </button>
+    </div>
+</div>

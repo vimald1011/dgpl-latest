@@ -1,0 +1,43 @@
+.container-own-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 99vw;
+  max-width: 1700px;
+  height: calc(15rem + 8vh);
+  min-height: fit-content;
+  padding: 0 0 1rem 0;
+  background-color: var(--form-border);
+  margin: 0;
+}
+
+.counter-own h1 {
+  color: var(--accent-color);
+}
+
+.counter-own p {
+  font-family: var(--paragraph-font);
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.icon-fill {
+  color: var(--secondary-color);
+}
+
+@media (max-width: 580px) {
+  .container-own-counter {
+    padding-top: 1rem;
+  }
+
+  .couter-mobile-inside {
+    width: 45% !important;
+    padding: 1rem 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .counter-own p {
+    font-size: 20px;
+  }
+}

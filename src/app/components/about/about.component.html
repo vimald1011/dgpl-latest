@@ -1,0 +1,24 @@
+<div class="about-us-own">
+    <div class="carousel-wrapper" data-aos="fade-up" data-aos-delay="300">
+        <div class="image-slice" *ngFor="let slice of [0,1,2,3]; let i = index" [ngClass]="'slice-' + i"
+            [ngStyle]="{'background-image': 'url(' + currentImage + ')'}">
+        </div>
+    </div>
+    <div class="about-content" data-aos="fade-up" data-aos-delay="300">
+        <h2 class="main-heading">who we are
+        </h2>
+        <p class="main-paragraph about-section-paragraph">With over a decade of hands-on experience, <span
+                class="company-name">Dwarika
+                Geosynthetics Pvt. Ltd.</span>
+            delivers expert geosynthetic and
+            infrastructure solutions across India. Evolving from <span class="company-name"> DPS Infrastructure and
+                Developers </span> (est. 2014), we
+            specialize in RE
+            wall works, crash barriers, gabions, and slope protection. Backed by a skilled team and turnkey
+            execution capabilities,
+            we ensure quality, precision, and reliability in every project.</p>
+        <div class="about-know-button">
+            <button class="button-19" role="button" (click)="navigateToAboutUS()">get to know us</button>
+        </div>
+    </div>
+</div>

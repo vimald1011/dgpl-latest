@@ -1,0 +1,39 @@
+<div class="bg-transparent sticky-top navbar-sticy-background main-div-navbar text-uppercase">
+    <nav class="navbar navbar-expand-lg navbar-light py-0 px-4 white-background">
+        <a [routerLink]="['']" class="navbar-brand d-flex align-items-center text-center">
+            <div class="p-2 me-2">
+                <img class="img-fluid" src="images/logo.jpg" alt="Icon" style=" height: 70px;">
+            </div>
+        </a>
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+            fdprocessedid="9k35zi" (click)="showNavBar()">
+            @if (!isNavBtnClicked) {<i class="bi bi-list"></i>} @else {<i class="bi bi-x-lg"></i>}
+        </button>
+        <div class="collapse navbar-collapse navbarCollapse-own" id="navbarCollapse" [class.show]="isNavBtnClicked">
+            <div class="navbar-nav ms-auto navbar-expand-own white-background">
+                <a [routerLink]="['']" class="nav-item nav-link active ">Home</a>
+                <div class="nav-item dropdown" (mouseenter)="showService()" (mouseleave)="showService()">
+                    <a class="nav-link dropdown-toggle vimal" data-bs-toggle="dropdown"
+                        (click)="showClickService()">Services</a>
+
+                    <div class="dropdown-menu rounded-0 m-0" [ngClass]="{'show': isServiceClicked}">
+                        @for (service of services; track $index) {
+                        <a [routerLink]="service.router_link_url" class="dropdown-item" (click)="showClickService()">{{
+                            service.title_name }}</a>
+                        }
+
+                    </div>
+
+                </div>
+                <a [routerLink]="['/projects']" class="nav-item nav-link ">Projects</a>
+                <a [routerLink]="['']" class="nav-item nav-link ">Products</a>
+                <a [routerLink]="['/about']" class="nav-item nav-link ">About</a>
+                <a [routerLink]="['/career']" class="nav-item nav-link ">Career</a>
+                <a [routerLink]="['/contact']" class="nav-item nav-link ">Contact</a>
+
+                <a [routerLink]="['/contact']" class="btn px-3 d-lg-flex nav-item appointmentBtn">Get in Touch</a>
+
+            </div>
+        </div>
+    </nav>
+</div>

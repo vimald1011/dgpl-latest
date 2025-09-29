@@ -1,0 +1,116 @@
+.discription-own {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: fit-content;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 7rem;
+}
+
+.discription-carousel-slide {
+  width: 95%;
+  height: 40rem;
+}
+
+.discription-carousel-slide .carousel-inner {
+  width: 100%;
+  height: 100%;
+}
+
+.discription-carousel-slide .carousel-inner .carousel-item {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.discription-carousel-slide .carousel-inner .carousel-item img {
+  width: 100%;
+  height: 100%;
+}
+
+.container-discription-content {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: fit-content;
+}
+
+.discription-content {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 2em 0 0;
+  margin: 1em 0;
+}
+
+@media (max-width: 450px) {
+  .container-discription-content {
+    padding: 0 1.5rem;
+  }
+  .discription-carousel-slide {
+    height: 20rem;
+    width: 100%;
+  }
+
+  .discription-content {
+    padding: 0;
+  }
+}
+
+@media (min-width: 451px) {
+  .discription-carousel-slide {
+    height: 20rem;
+  }
+
+  .description-own-tablet {
+    flex-direction: column;
+  }
+
+  .description-own-tablet div:nth-child(1),
+  .description-own-tablet div:nth-child(2) {
+    width: 100%;
+    min-width: 40rem;
+  }
+}
+
+@media (min-width: 1000px) {
+  .description-own {
+    width: 99vw;
+    height: fit-content;
+    min-height: 35rem;
+    flex-direction: row;
+    margin: 0;
+    padding: 2rem 4rem !important;
+  }
+
+  .discription-carousel-slide {
+    height: 30rem;
+  }
+
+  .description-own-tablet {
+    flex-direction: row;
+  }
+
+  .description-own-tablet div:nth-child(1),
+  .description-own-tablet div:nth-child(2) {
+    width: 50%;
+  }
+
+  .container-discription-content {
+    margin: 0;
+  }
+
+  .discription-content {
+    height: 30rem;
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  .main-paragraph-discription {
+    font-size: 20px;
+  }
+}

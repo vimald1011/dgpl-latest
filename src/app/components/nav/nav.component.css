@@ -1,0 +1,85 @@
+.main-div-navbar {
+  font-family: var(--nav-text);
+  z-index: 4;
+  height: 8rem;
+  width: 100vw;
+  max-width: 1700px;
+}
+
+.navbar-expand-own {
+  transition: 0.5s ease-in-out;
+  gap: 1rem;
+  font-weight: 600;
+}
+
+.white-background .nav-item {
+  color: #fee7ca;
+  opacity: 1;
+  transition: all 0.3s ease-in-out;
+}
+
+.white-background .nav-item > a {
+  color: #fee7ca;
+  opacity: 1;
+  transition: all 0.3s ease-in-out;
+}
+
+.white-background .nav-item:hover,
+.white-background .nav-item > a:hover {
+  color: var(--secondary-color);
+}
+
+.appointmentBtn {
+  background-color: var(--secondary-color);
+  color: #000;
+  font-weight: 600;
+}
+
+.white-background .appointmentBtn {
+  color: #000;
+}
+
+.navbarCollapse-own {
+  transition: 1s ease-in-out;
+}
+
+.vimal {
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .navbarCollapse-own {
+    padding: 5%;
+  }
+
+  .trans-background .navbarCollapse-own {
+    background-color: var(--background-color);
+  }
+
+  .white-background .navbar-toggler {
+    color: #ffffff;
+    font-size: 2rem;
+  }
+}
+
+@media (min-width: 1000px) {
+  .main-div-navbar {
+    width: 99vw;
+  }
+}
+
+.appointmentBtn:hover {
+  background-color: var(--accent-color);
+}
+
+.white-background {
+  transition: 0.5s ease-in-out;
+  background-color: var(--primary-color);
+  color: #fee7ca;
+}
+
+.trans-background {
+  transition: 0.5s ease-in-out;
+  background: transparent;
+  transition: ease;
+}

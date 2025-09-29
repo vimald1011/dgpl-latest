@@ -1,0 +1,32 @@
+<div class="service-container mt-4">
+    <div class="container-own-service px-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="row justify-content-center">
+            <div class="col-12 my-service-heading-section">
+                <h2 class="mb-4 main-heading">Our Services</h2>
+                <p class="text-secondary lead fs-4 main-paragraph-service">We offer a specialized range of
+                    infrastructure services tailored for highways, expressways, bridges, and large-scale
+                    civil projects—ensuring strength, stability, and long-term performance in every structure we build.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <section class="container-service" data-aos="fade-up" data-aos-delay="300">
+        <section class="card__container">
+            @for (service of servicesData; track $index) {
+            <div class="card__bx rounded-3" style="--clr: #f5f5fd" data-aos="fade-up" data-aos-delay="400">
+                <div class="card__data rounded-2">
+                    <div class="card__icon rounded-2">
+                        <img [src]="service.img_ulr" alt="">
+                    </div>
+                    <div class="card__content">
+                        <h3 class="text-capitalize">{{service.title_name}}</h3>
+                        <p class="main-paragraph-first">{{service.paragraph}}</p>
+                        <a class="text-capitalize" [routerLink]="service.router_link_url">read more</a>
+                    </div>
+                </div>
+            </div>
+            }
+        </section>
+    </section>
+</div>

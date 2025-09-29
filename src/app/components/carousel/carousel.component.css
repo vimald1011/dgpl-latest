@@ -1,0 +1,49 @@
+#demo {
+  position: absolute;
+  top: 0;
+}
+
+.container-own {
+  width: 100vw;
+  max-width: 1700 !important;
+  overflow: hidden !important;
+  height: 68vh;
+}
+
+.carousel-item img {
+  max-width: 1700px;
+}
+
+.carousel-indicators button {
+  color: black;
+}
+
+@media (max-width: 450px) {
+  .carousel-item img {
+    height: 45vh;
+    width: 100vw;
+  }
+  .container-own {
+    height: 28vh;
+  }
+}
+@media (min-width: 780px) and (max-width: 1000px) {
+  .carousel-item img {
+    height: 60vh;
+    width: 100vw;
+  }
+  .container-own {
+    background-color: blue;
+    height: 49vh;
+  }
+}
+@media (min-width: 1001px) {
+  .carousel-item img {
+    height: 85vh;
+    width: 99vw;
+  }
+  .container-own {
+    width: 99vw;
+    min-height: 450px;
+  }
+}

@@ -1,0 +1,64 @@
+.main-div-navbar {
+  font-family: var(--nav-text);
+  height: fit-content;
+  margin-bottom: 0;
+  max-width: 1700px;
+}
+
+.navbar-expand-own {
+  transition: 0.5s ease-in-out;
+  gap: 1rem;
+}
+
+.vimal {
+  cursor: pointer;
+}
+
+.white-background .nav-item {
+  color: var(--background-color);
+  opacity: 1;
+  transition: all 0.3s ease-in-out;
+  font-weight: 600;
+}
+
+.white-background .nav-item > a {
+  color: var(--background-color);
+  opacity: 1;
+  transition: all 0.3s ease-in-out;
+}
+
+.white-background .nav-item:hover,
+.white-background .nav-item > a:hover {
+  color: var(--secondary-color);
+}
+
+.appointmentBtn {
+  opacity: 1 !important;
+  background-color: var(--secondary-color);
+}
+
+.navbarCollapse-own {
+  transition: 1s ease-in-out;
+}
+
+@media (max-width: 800px) {
+  .navbarCollapse-own {
+    padding: 5%;
+  }
+
+  .white-background .navbar-toggler {
+    color: #ffffff;
+    font-size: 2rem;
+  }
+}
+
+.appointmentBtn:hover {
+  background-color: var(--accent-color);
+  color: #ffffff;
+}
+
+.white-background {
+  transition: 0.5s ease-in-out;
+  background-color: var(--primary-color);
+  color: var(--background-color);
+}

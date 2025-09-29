@@ -1,0 +1,177 @@
+.my-won {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 99vw;
+  max-width: 1700px;
+  height: 60vh;
+  max-height: 700px;
+  min-height: fit-content;
+  overflow: hidden;
+  margin-bottom: 4rem;
+  background-color: var(--form-border);
+}
+
+swiper-container {
+  width: 30rem;
+  height: 20rem;
+}
+
+swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+/* 
+swiper-slide:nth-child(1n) {
+  background-color: rgb(206, 17, 17);
+}
+
+swiper-slide:nth-child(2n) {
+  background-color: rgb(0, 140, 255);
+}
+
+swiper-slide:nth-child(3n) {
+  background-color: rgb(10, 184, 111);
+}
+
+swiper-slide:nth-child(4n) {
+  background-color: rgb(211, 122, 7);
+}
+
+swiper-slide:nth-child(5n) {
+  background-color: rgb(118, 163, 12);
+}
+
+swiper-slide:nth-child(6n) {
+  background-color: rgb(180, 10, 47);
+}
+
+swiper-slide:nth-child(7n) {
+  background-color: rgb(35, 99, 19);
+}
+
+swiper-slide:nth-child(8n) {
+  background-color: rgb(0, 68, 255);
+}
+
+swiper-slide:nth-child(9n) {
+  background-color: rgb(218, 12, 218);
+}
+
+swiper-slide:nth-child(10n) {
+  background-color: rgb(54, 94, 77);
+} */
+
+.details-section-product {
+  height: 100%;
+  position: relative;
+}
+
+.details-section-product .image-section {
+  width: 100%;
+  height: 100%;
+  background-color: var(--secondary-color);
+}
+
+.image-section img {
+  clip-path: polygon(40% 0, 100% 0, 100% 100%, 60% 100%);
+  width: 100%;
+  height: 100%;
+}
+
+.details-section-product .content-products-section {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  width: 40%;
+  height: min-content;
+  max-height: 90%;
+  overflow: hidden;
+}
+
+.content-products-section h3 {
+  font-family: var(--nav-text);
+}
+
+.content-products-section p {
+  margin-top: 1rem;
+  font-family: var(--paragraph-text);
+  width: 100%;
+  height: 7rem;
+  overflow: hidden;
+}
+
+.content-products-section button {
+  margin-top: 1rem;
+  margin-left: 4rem;
+  background-color: var(--accent-color);
+  border: none;
+  color: var(--background-color);
+}
+
+.content-products-section button:hover {
+  background-color: var(--primary-color);
+  opacity: 0.9;
+  border: none;
+}
+
+@media (max-width: 499px) {
+  .my-won {
+    margin-top: 0 !important;
+    padding-top: 2.5rem;
+    height: 50vh;
+  }
+
+  .mySwiperOwn {
+    height: 80%;
+    padding: 1rem 1rem;
+  }
+
+  swiper-slide {
+    width: 25rem;
+    height: 100%;
+  }
+
+  .content-products-section button {
+    margin-top: 6rem;
+    margin-left: 1rem;
+  }
+}
+
+@media (min-width: 500px) {
+  .my-won {
+    height: 50vh;
+  }
+
+  .mySwiperOwn {
+    height: 50%;
+    padding: 1rem 2rem;
+  }
+
+  swiper-slide {
+    width: 30rem;
+    height: 100%;
+  }
+
+  .content-products-section button {
+    margin-top: 1rem;
+    margin-left: 2rem;
+  }
+}
+
+@media (min-width: 1000px) {
+  .my-won {
+    height: 60vh;
+    padding: 1rem 4rem;
+  }
+
+  .mySwiperOwn {
+    height: 80%;
+  }
+}

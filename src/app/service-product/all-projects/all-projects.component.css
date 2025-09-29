@@ -1,0 +1,119 @@
+.project-container-own {
+  width: 99vw;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background-image: linear-gradient(45deg, #e5ebff 40%, #abc3ff 90%);
+  padding-bottom: 2rem;
+}
+
+.header-section {
+  width: 100%;
+  height: 20rem;
+  background-color: #425e8f;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.header-section h1 {
+  color: #fee7ca;
+  font-size: 4rem;
+  font-family: var(--nav-text);
+  font-weight: 600;
+  text-transform: capitalize;
+  margin-left: 4rem;
+}
+
+.main-showcase-section {
+  margin: 5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  row-gap: 5rem;
+  width: 90%;
+  height: fit-content;
+  align-items: flex-start;
+}
+
+.project-individual {
+  width: 40%;
+  height: fit-content;
+  min-height: 25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  box-shadow: 2px 2px 7px var(--primary-color);
+  overflow: hidden;
+  border-radius: 5px;
+  background-color: var(--background-color);
+}
+
+.project-individual:hover .image-showcase-div {
+  box-shadow: 0 0 0 10rem var(--secondary-color);
+}
+
+.image-showcase-div {
+  width: 90%;
+  height: 15rem;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+  box-shadow: 0 0 0 3px var(--secondary-color);
+  border: 5px solid var(--accent-color);
+  border-radius: 5px;
+}
+
+.image-showcase-div img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: var(--transform);
+  border-radius: 2px;
+}
+
+.project-individual:hover .image-showcase-div img {
+  transform: scale(1.05);
+}
+
+.naming-section a {
+  border: 2px solid var(--accent-color);
+  transition: var(--transform);
+}
+
+.project-individual:hover .naming-section a {
+  background-color: var(--background-color);
+  border: 2px solid var(--accent-color);
+}
+
+.project-individual:hover .naming-section a:hover {
+  background-color: var(--accent-color);
+  border: 2px solid var(--background-color);
+  color: var(--background-color);
+}
+
+.naming-section {
+  width: 90%;
+}
+
+@media (max-width: 500px) {
+  .project-individual {
+    width: 100%;
+  }
+}
+
+@media (min-width: 501px) {
+  .project-individual {
+    width: 47%;
+  }
+}
+
+@media (min-width: 1000px) {
+  .project-individual {
+    width: 40%;
+  }
+}

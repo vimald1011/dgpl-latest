@@ -1,0 +1,228 @@
+.carousel-wrapper {
+  position: relative;
+  width: 99vw;
+  max-width: 1700px;
+  height: 40rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  overflow: hidden;
+}
+
+.image-slice {
+  background-size: 200% 200%;
+  background-repeat: no-repeat;
+  transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.slice-0 {
+  background-position: left top;
+}
+.slice-1 {
+  background-position: right top;
+}
+.slice-2 {
+  background-position: left bottom;
+}
+.slice-3 {
+  background-position: right bottom;
+}
+
+/* my own button css here */
+.button-19 {
+  appearance: button;
+  background-color: var(--accent-color);
+  border: solid transparent;
+  border-radius: 16px;
+  border-width: 0 0 4px;
+  box-sizing: border-box;
+  color: #ffffff;
+  cursor: pointer;
+  display: inline-block;
+  font-family: din-round, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  line-height: 20px;
+  margin: 0;
+  outline: none;
+  overflow: visible;
+  padding: 13px 16px;
+  text-align: center;
+  text-transform: uppercase;
+  touch-action: manipulation;
+  transform: translateZ(0);
+  transition: filter 0.2s;
+  user-select: none;
+  -webkit-user-select: none;
+  vertical-align: middle;
+  white-space: nowrap;
+  min-width: fit-content;
+  width: 30%;
+}
+
+.button-19:after {
+  background-clip: padding-box;
+  background-color: #2bb0a3;
+  border: solid transparent;
+  border-radius: 16px;
+  border-width: 0 0 4px;
+  bottom: -4px;
+  content: "";
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: -1;
+}
+
+.button-19,
+.button-19:focus {
+  user-select: auto;
+}
+
+.button-19:hover:not(:disabled) {
+  filter: brightness(1.1);
+  -webkit-filter: brightness(1.1);
+}
+
+.button-19:disabled {
+  cursor: auto;
+}
+
+.button-19:active {
+  border-width: 4px 0 0;
+  background: none;
+}
+/* my button code is end here  */
+
+.about-us-own {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100vw;
+  max-width: 1700px;
+  height: fit-content;
+  min-height: 80rem;
+  justify-content: center;
+  align-items: center;
+  column-gap: 4rem;
+  padding: 4rem 0;
+  background-color: var(--form-border);
+}
+
+.about-carousel-slide {
+  width: 95%;
+  height: 40rem;
+}
+
+.about-carousel-slide .carousel-inner {
+  width: 100%;
+  height: 100%;
+}
+
+.about-carousel-slide .carousel-inner .carousel-item {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.about-carousel-slide .carousel-inner .carousel-item img {
+  width: 100%;
+  height: 100%;
+}
+
+.about-content {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0;
+  margin: 1em 0;
+}
+
+.about-content .about-know-button {
+  padding-top: 2rem;
+  width: 100%;
+  height: 8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.company-name {
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.company-name:nth-child(1) {
+  color: var(--primary-color);
+}
+
+.company-name:nth-child(2) {
+  color: var(--accent-color);
+}
+
+@media (max-width: 450px) {
+  .about-us-own {
+    padding: 2rem;
+    min-height: 70rem;
+  }
+
+  .about-section-paragraph {
+    padding: 0;
+    font-size: 1.2rem;
+  }
+
+  .carousel-wrapper {
+    padding: 0 1rem;
+    height: 20rem;
+  }
+
+  .button-19 {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 451px) {
+  .about-us-own {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .about-us-own {
+    width: 99vw;
+    height: fit-content;
+    min-height: 33rem;
+    flex-direction: row;
+    margin: 0;
+    padding: 2rem 5rem;
+  }
+
+  .carousel-wrapper {
+    height: 30rem;
+  }
+
+  .container-about-content {
+    padding-left: 2rem;
+    height: 30rem;
+    padding-top: 0;
+  }
+
+  .about-content {
+    height: 30rem;
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  .about-content .about-know-button {
+    position: relative;
+  }
+  .about-content .about-know-button .button-19 {
+    position: absolute;
+    bottom: 0;
+  }
+}

@@ -1,0 +1,27 @@
+<div class="my-won mt-4" id="products">
+
+    <div class="container-own-product" data-aos="fade-up" data-aos-delay="300">
+        <h2 class="mb-4 main-heading">Our products</h2>
+        <p class="text-secondary lead fs-4 main-paragraph">Our comprehensive range of services caters to
+            cyclists of all levels, whether you're a casual rider, a commuter, or a seasoned enthusiast.</p>
+    </div>
+
+
+    <swiper-container class="mySwiper" pagination="true" effect="cards" grab-cursor="true" autoplay-delay="2500"
+        autoplay-disable-on-interaction="false">
+        @for (product of products; track $index) {
+        <swiper-slide>
+            <div class="details-section-product">
+                <div class="image-section">
+                    <img [src]="product.img_ulr" alt="">
+                </div>
+                <div class="content-products-section">
+                    <h3 class="text-uppercase">{{product.title_name}}</h3>
+                    <p>{{product.paragraph}}</p>
+                    <!-- <button class="btn text-uppercase">read more </button> -->
+                </div>
+            </div>
+        </swiper-slide>
+        }
+    </swiper-container>
+</div>

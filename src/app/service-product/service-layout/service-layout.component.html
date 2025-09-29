@@ -1,0 +1,21 @@
+<app-nav-all></app-nav-all>
+<div class="container-services-seprete">
+    <section class="top-heading-image">
+        <img [src]="images[0].image_url" alt="{{ heading }}">
+    </section>
+    <article class="artical-content">
+        <h2 class="text-uppercase">{{ heading }}</h2>
+        <p class="main-paragraph">{{ description }}</p>
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item" *ngFor="let image of images; let i = index" [class.active]="i === 0">
+                    <img [src]="image.image_url" class="d-block w-100" alt="Service Image">
+                </div>
+            </div>
+        </div>
+        <div class="main-paragraph" [innerHTML]="longDescription"></div>
+    </article>
+</div>
+
+<app-contact></app-contact>
+<app-footer-section></app-footer-section>
